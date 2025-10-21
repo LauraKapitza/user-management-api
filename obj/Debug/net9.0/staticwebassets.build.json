@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "z8f0zZTD0UNptdrRtllUMXz/D+mkQzFxmj1Vdr7qK9g=",
+  "Source": "UserManagementAPI",
+  "BasePath": "_content/UserManagementAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "UserManagementAPI\\wwwroot",
+      "Source": "UserManagementAPI",
+      "ContentRoot": "C:\\Users\\PinkMarshmallow\\Documents\\coursera\\UserManagementAPI\\UserManagementAPI\\wwwroot\\",
+      "BasePath": "_content/UserManagementAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}
